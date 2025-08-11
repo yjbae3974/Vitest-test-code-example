@@ -1,0 +1,38 @@
+{
+    "name": "calculator-esm",
+    "version": "1.0.0",
+    "description": "4칙연산 계산기 - ESM 방식",
+    "type": "module",
+    "main": "src/calculator.js",
+    "scripts": {
+        "test": "vitest",
+        "test:run": "vitest run",
+        "test:ui": "vitest --ui",
+        "test:coverage": "vitest --coverage",
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "keywords": [
+        "calculator",
+        "esm",
+        "vanilla-js"
+    ],
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+        "@testing-library/jest-dom": "^6.6.4",
+        "@testing-library/react": "^16.3.0",
+        "@vitejs/plugin-react": "^4.2.1",
+        "@vitest/coverage-v8": "^1.0.0",
+        "@vitest/ui": "^1.0.0",
+        "jsdom": "^23.0.1",
+        "msw": "^2.10.4",
+        "vite": "^5.0.8",
+        "vitest": "^1.0.0"
+    },
+    "dependencies": {
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0"
+    }
+}
